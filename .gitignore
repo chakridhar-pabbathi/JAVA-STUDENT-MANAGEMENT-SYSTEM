@@ -1,0 +1,29 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+target/
+build/
+
+# Intellij
+.idea/
+*.iml
+/out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (persisted runtime files)
+data/
+*.log
+
+# Test reports
+*.xml
+surefire-reports/
